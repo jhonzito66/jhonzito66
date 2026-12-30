@@ -28,7 +28,7 @@ React Native (Expo), SQLite, Fastify, PostgreSQL, Docker. [Watch it, 17 seconds]
 **[Invoice review](https://github.com/jhonzito66/invoice-review)** is a web app where a language model reads a supplier invoice, plain code checks the sums, and a person decides. The model can never approve anything, and the database refuses to approve the same invoice twice.<br>
 React, Fastify, PostgreSQL, Claude API, Docker. [Watch it, 20 seconds](https://github.com/jhonzito66/invoice-review/blob/main/docs/media/review.gif)
 
-Both use invented data. The sample answers in Invoice review were written by hand, and the one in the picture has a wrong total on purpose. That app has not run with a real model yet.
+Both use invented data. The phone screens are from an iPhone simulator and an Android emulator. The sample answers in Invoice review were written by hand, and the one in the picture has a wrong total on purpose. That app has not run with a real model yet.
 
 ## What I have built at work
 

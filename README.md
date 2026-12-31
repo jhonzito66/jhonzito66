@@ -45,7 +45,7 @@ At a meat plant, one system replaced paper records and typing invoices by hand. 
 - **Web and APIs:** TypeScript, React, Next.js, Node.js, Fastify
 - **Mobile and offline:** React Native (Expo), SQLite, PowerSync, Flutter
 - **Data and delivery:** PostgreSQL, Redis, Docker, GitHub Actions, Cloudflare
-- **AI and automation:** Claude API, LLM agents, n8n
+- **AI and automation:** Claude API, LLM agents
 - **Other back end:** Java and Spring Boot
 
 ## How I work with AI
